@@ -397,6 +397,7 @@ nyc-property-report
 zoning-analysis-nyc
 zoning-envelope
 occupancy-calculator
+code-compliance
 epd-to-spec
 site-visit-report
 "

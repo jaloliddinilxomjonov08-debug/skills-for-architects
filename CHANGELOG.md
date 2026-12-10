@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- `code-compliance`: check a design against applicable building-code provisions (egress, accessibility, fire separation, height and area, plumbing) and return a sourced checklist with `complies`, `does not comply`, `unresolved` or `not applicable` per requirement. No bundled code tables; occupant loads stay with `occupancy-calculator`.
+
 ## [1.5.4] - 2026-11-25
 
 A release on 1.5.3 that adds the Rhino cluster: seven skills for architectural modeling in Rhino 9 on macOS and Windows, with two ways in and the same skills in both: from Rhino's AI panel, or from your terminal, with Claude Code or another agent connected through Rhino 9's built-in MCP server (see the README). It also adds `start` and points the FF&E skills to the optional Norma index. It is **not fully compatible** with 1.5.3: it removes the Norma assistant and the agent definitions and renames `norma-support` to `support`, with no aliases; see Breaking for what to do instead. Install or update the plugin, then open a new AI panel session in Rhino 9, or connect your agent with `MCPConnect` and `MCPStart`.

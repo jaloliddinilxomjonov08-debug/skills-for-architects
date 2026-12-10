@@ -92,7 +92,8 @@
     "skill:rhino-thinline": "portable",
     "skill:rhino-axon": "portable",
     "skill:rhino-bom": "portable",
-    "skill:rhino-agent-team": "portable"
+    "skill:rhino-agent-team": "portable",
+    "skill:code-compliance": "jurisdiction-calculation"
   },
   "references": [
     {

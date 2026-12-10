@@ -3,10 +3,11 @@
   "id": "cluster:programming",
   "name": "Programming",
   "maintainer": "Arch Studio maintainers",
-  "scope": "Workplace programs and occupancy calculation procedures.",
+  "scope": "Workplace programs, occupancy calculation and building-code compliance check procedures.",
   "members": [
     "skill:workplace-programmer",
     "skill:occupancy-calculator",
+    "skill:code-compliance",
     "studio:workspace-contract",
     "knowledge:sources",
     "knowledge:jurisdictions"

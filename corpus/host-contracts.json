@@ -295,6 +295,7 @@
     "skill:rhino-thinline": "skills/rhino-thinline/host-contract.json",
     "skill:rhino-axon": "skills/rhino-axon/host-contract.json",
     "skill:rhino-bom": "skills/rhino-bom/host-contract.json",
-    "skill:rhino-agent-team": "skills/rhino-agent-team/host-contract.json"
+    "skill:rhino-agent-team": "skills/rhino-agent-team/host-contract.json",
+    "skill:code-compliance": "skills/code-compliance/host-contract.json"
   }
 }

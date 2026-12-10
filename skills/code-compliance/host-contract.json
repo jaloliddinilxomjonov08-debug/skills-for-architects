@@ -1,0 +1,53 @@
+{
+  "path": "skills/code-compliance/SKILL.md",
+  "responsibility": "Check a design against applicable building-code provisions — egress, accessibility, fire separation, height/area, plumbing — with sourced locators and pass/fail/unresolved findings. Use for \"does this comply,\" code review checklists, or a code analysis sheet; not for zoning or occupant-load arithmetic alone.",
+  "inputs": "Supplied task and selected source scope; exact destination only for requested persistence or application work. Load project context only when the task needs project records.",
+  "owned_records": [
+    "code-compliance.json"
+  ],
+  "non_owned_records": [
+    "PROJECT.md",
+    "STUDIO.md",
+    "TASKS.csv",
+    "TIME.csv",
+    "proposals/",
+    "agreement/",
+    "INVOICES.csv",
+    "ffe/items-and-schedules",
+    "product-library.csv",
+    "epd-library.csv",
+    "ffe/jobs/input-manifests"
+  ],
+  "delegation": "inherit-scope-target-permissions-and-evidence",
+  "modes": [
+    {
+      "mode": "answer"
+    },
+    {
+      "mode": "research"
+    },
+    {
+      "mode": "file-read"
+    },
+    {
+      "mode": "file-output",
+      "when": "Only for requested task-state files, reports or diagrams at an authorized destination; inline output requires no write.",
+      "required": [
+        "file.read",
+        "file.write"
+      ],
+      "optional": [
+        "process.run"
+      ]
+    },
+    {
+      "mode": "delegate",
+      "when": "Only for requested complementary domain work or authorized project facts, decisions, document placement or registration; inherit scope, source evidence and permissions."
+    }
+  ],
+  "execution": {
+    "model": "harness-native",
+    "contract": "skills/code-compliance/SKILL.md",
+    "operations": []
+  }
+}

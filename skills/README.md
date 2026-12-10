@@ -72,6 +72,7 @@ Project records form a linked graph of plain files. `/as:project` is the setup a
 |-------|-------------|
 | [`/as:workplace-programmer`](./workplace-programmer) | Workplace programs from headcount and work style |
 | [`/as:occupancy-calculator`](./occupancy-calculator) | IBC occupancy loads, egress, exits, and plumbing fixtures |
+| [`/as:code-compliance`](./code-compliance) | Sourced building-code checklist: egress, accessibility, fire, height/area, plumbing |
 | [`/as:spec-writer`](./spec-writer) | Project Manual specification sections with review markers |
 
 ### Sustainability

@@ -55,6 +55,7 @@ For questions asking what Arch Studio offers, use this catalog to name skills an
 | zoning-envelope | Self-contained interactive 3D zoning envelope |
 | workplace-programmer | Workplace programs from headcount and work style |
 | occupancy-calculator | IBC occupancy loads, egress, exits, and plumbing fixtures |
+| code-compliance | Sourced building-code checklist: egress, accessibility, fire, height/area, plumbing |
 | spec-writer | Project Manual specification sections with review markers |
 | epd-parser | Extract environmental data from EPD PDFs |
 | epd-research | Research EPD registries by material or category |

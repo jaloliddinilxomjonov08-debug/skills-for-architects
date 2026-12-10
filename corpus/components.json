@@ -114,6 +114,56 @@
       }
     },
     {
+      "id": "skill:code-compliance",
+      "category": "skills",
+      "path": "skills/code-compliance/SKILL.md",
+      "owner": "Arch Studio maintainers",
+      "execution": "instructions",
+      "dependencies": [
+        "knowledge:sources",
+        "knowledge:jurisdictions",
+        "knowledge:host-contracts"
+      ],
+      "capability": {
+        "description": "Check a design against applicable building-code provisions — egress, accessibility, fire separation, height/area, plumbing — with sourced locators and pass/fail/unresolved findings. Use for \"does this comply,\" code review checklists, or a code analysis sheet; not for zoning or occupant-load arithmetic alone.",
+        "hostContract": "skills/code-compliance/host-contract.json",
+        "executionOwner": "host",
+        "triggers": [
+          "Check a design against applicable building-code provisions — egress, accessibility, fire separation, height/area, plumbing — with sourced locators and pass/fail/unresolved findings. Use for \"does this comply,\" code review checklists, or a code analysis sheet; not for zoning or occupant-load arithmetic alone."
+        ],
+        "exclusions": [
+          "No Arch Studio executable acquisition or unrequested record ownership"
+        ],
+        "inputs": [
+          "Supplied task and selected source scope; exact destination only for requested persistence or application work. Load project context only when the task needs project records."
+        ],
+        "outputs": [
+          "Requested verified native result with actual source evidence and unresolved limitations"
+        ],
+        "references": [
+          "skills/code-compliance/SKILL.md",
+          "skills/code-compliance/host-contract.json",
+          "docs/host-harness-contract.md",
+          "docs/host-adapters.md",
+          "docs/completion-reporting.md",
+          "corpus/host-contracts.json",
+          "docs/workspace-model.md",
+          "corpus/sources/catalog.json"
+        ],
+        "conditionalReferences": [
+          {
+            "path": "skills/project/references/context-resolution.md",
+            "when": "Existing governed project context is required."
+          },
+          {
+            "path": "rules/professional-disclaimer.md",
+            "when": "The requested result contains regulatory or life-safety analysis."
+          }
+        ],
+        "handoffs": []
+      }
+    },
+    {
       "id": "skill:color-palette-generator",
       "category": "skills",
       "path": "skills/color-palette-generator/SKILL.md",

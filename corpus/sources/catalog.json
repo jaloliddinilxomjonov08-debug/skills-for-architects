@@ -256,6 +256,7 @@
         "max_bytes": 262144
       },
       "existing_skills": [
+        "code-compliance",
         "occupancy-calculator"
       ],
       "topics": [
